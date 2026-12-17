@@ -73,9 +73,7 @@ index.words[token] → [hash, ...]     index.authors[author] → [hash, ...]
 - `minigit/index.py`: 작성자·키워드 역색인
 - `scenarios/demo.txt`: 반복 실행할 수 있는 시연 명령
 
-## 범위와 한계
-
-저장소 상태는 메모리에만 있으며 `INIT` 또는 프로그램 종료 시 사라집니다. 파일 스냅샷, 스테이징, 병합, 푸시, 풀은 구현하지 않았습니다. 실제 Git은 내용 주소 기반 객체를 디스크에 저장하고 refs를 관리하며, 로그 출력 규칙도 이 과제 모델과 다릅니다.  
+## 검증
 
   
 "현재 폴더 아래의 모든 .py 파일에서 sorted(, .sort(, networkx, heapq, bisect 중 하나라도 포함된 줄을 파일 경로와 줄 번호까지 함께 보여줘"  
